@@ -1,37 +1,26 @@
 # Hi, I'm Daniel 👋
 
-I'm a **Product-minded builder** with a background spanning product management, data analytics, user experience, and leadership.  
+I work on **Product Adoption at [PostHog](https://posthog.com)** 🦔. I run two programs that help customers get started and adopt more of the product as they grow.
 
-Over the past decade at [Automattic](https://automattic.com), I worked across teams like WordPress.com, WooCommerce, Tumblr, and People Analytics — helping design, support, and scale products used by millions.
+One question I spend a lot of time on is how to tell when someone needs a hand. I built [the SQL model our team uses to decide who to reach out to](https://posthog.com/blog/scaling-customer-success) based on how people use PostHog and what their next bill might look like.
 
-### 🌱 What I'm focused on:
-- Building simple, user-centered products that solve real problems
-- Creating better internal systems and workflows across data, support, and product
-- Writing clean documentation, wireframes, and prototypes to drive alignment
-- Bridging technical, analytical, and user needs into clear, actionable plans
-- Learning Ruby on Rails and improving my ability to build and ship small web applications
+## A few things I've worked on
 
-### 👨‍💻 Tech familiarity:
-- **Languages:** SQL, Python, LookML, beginner-level Ruby, basic HTML/CSS
-- **Frameworks:** Early experience with Ruby on Rails
-- **Data:** BigQuery, Looker, Superset, ETL workflows, KPI design
-- **Product:** Figma, Jira, Confluence, Shape Up methodology
-- **Development:** GitHub, Pull Requests, Cursor, basic scripting and automation
-- **AI Usage:** Daily use of AI tools to accelerate research, writing, prototyping, problem-solving, and technical execution
-- **Other:** Open source contributor mindset, async collaboration, remote leadership
+- **Buying a home abroad.** As Product Manager at REOS Global for my MBA practicum, I worked with the CTO on the first version of the product. I [mapped the buyer's experience](https://github.com/danieldanilov/danieldanilov/blob/main/portfolio/reos-2026/board-investor-flow.png) and cut the proposed intake from 17 questions to five.
+- **Permissions for AI agents.** An agent that adds a note to a customer account shouldn't need permission to delete the account. I added [a narrower API permission](https://github.com/PostHog/posthog/pull/130455) and [wired it into PostHog's agents](https://github.com/PostHog/posthog/pull/130456).
+- **Making sense of feedback at Tumblr.** I helped build [a tool that grouped customer feedback by topic and sentiment](https://data.blog/2023/12/18/hack-project-support-feedback-firehose/) so the team could spot recurring issues.
 
-### ✍️ A few highlights:
-- Led major data workflow improvements for Tumblr and People Analytics teams
-- Coordinated 300+ volunteers for a 3,000-person WordCamp Asia event (3,000+ attendees)
-- Published 1,400+ internal posts and 2,400+ comments shaping product, support, and strategy discussions
-- Pitched and helped introduce Shape Up methods into company-wide projects
-- Built automation scripts to clean up analytics pipelines, dashboards, and internal tooling
+<details>
+<summary>Work history</summary>
 
-### 📫 Let's connect:
-- [My Website](https://danieldanilov.com)
-- [LinkedIn](https://linkedin.com/in/danieldanilov)
+| Company | Role | Dates |
+| --- | --- | --- |
+| PostHog | Product Adoption | July 2025 to present |
+| REOS Global | Product Manager (MBA practicum) | May 2026 to October 2026 |
+| Automattic | Product Analytics | June 2023 to August 2025 |
+| | Program Manager | June 2016 to May 2023 |
+| | Product Specialist | September 2014 to May 2016 |
 
----
+</details>
 
-I love solving real problems, simplifying complexity, and helping teams and products grow.  
-Always learning, always building.
+[Website](https://danieldanilov.com) · [LinkedIn](https://www.linkedin.com/in/danieldanilov/)
